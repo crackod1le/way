@@ -42,6 +42,12 @@ To update, open Way and use **Check for updates** in the app (when available in 
 
 Release APKs may be provided for different Android CPU architectures. Choose the variant supported by your device.
 
+## Credits
+
+Way is a modified version of [Chumpy](https://github.com/ChumpyXray/Chumpy).
+
+Thanks to the original developers.
+
 ## Developer
 
 **Wayna**
@@ -51,5 +57,6 @@ Release APKs may be provided for different Android CPU architectures. Choose the
 <div align="center">
 
 Made with care · **Way**
+
 
 </div>
