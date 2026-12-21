@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.svg" width="112" alt="Way app icon" />
+<img src="./icon.svg" width="112" alt="Way app icon" />
 
 # Way
 
